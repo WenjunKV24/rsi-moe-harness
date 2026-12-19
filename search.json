@@ -1,0 +1,213 @@
+{
+  "initial": {
+    "gain": 1,
+    "horizon": 0
+  },
+  "config": {
+    "gain": 4,
+    "horizon": 256
+  },
+  "trace": [
+    {
+      "round": 1,
+      "base": {
+        "gain": 1,
+        "horizon": 0
+      },
+      "options": [
+        {
+          "gain": 2,
+          "horizon": 0
+        },
+        {
+          "gain": 1,
+          "horizon": 512
+        }
+      ],
+      "train_costs": [
+        4401416,
+        4401981
+      ],
+      "proposal": {
+        "gain": 2,
+        "horizon": 0
+      },
+      "before": 4461449,
+      "candidate": 4461425,
+      "accept": true
+    },
+    {
+      "round": 2,
+      "base": {
+        "gain": 2,
+        "horizon": 0
+      },
+      "options": [
+        {
+          "gain": 3,
+          "horizon": 0
+        },
+        {
+          "gain": 2,
+          "horizon": 512
+        }
+      ],
+      "train_costs": [
+        4401729,
+        4401425
+      ],
+      "proposal": {
+        "gain": 2,
+        "horizon": 512
+      },
+      "before": 4461425,
+      "candidate": 4461172,
+      "accept": true
+    },
+    {
+      "round": 3,
+      "base": {
+        "gain": 2,
+        "horizon": 512
+      },
+      "options": [
+        {
+          "gain": 1,
+          "horizon": 512
+        },
+        {
+          "gain": 3,
+          "horizon": 512
+        },
+        {
+          "gain": 2,
+          "horizon": 256
+        }
+      ],
+      "train_costs": [
+        4401981,
+        4401224,
+        4401257
+      ],
+      "proposal": {
+        "gain": 3,
+        "horizon": 512
+      },
+      "before": 4461172,
+      "candidate": 4460934,
+      "accept": true
+    },
+    {
+      "round": 4,
+      "base": {
+        "gain": 3,
+        "horizon": 512
+      },
+      "options": [
+        {
+          "gain": 4,
+          "horizon": 512
+        },
+        {
+          "gain": 3,
+          "horizon": 0
+        },
+        {
+          "gain": 3,
+          "horizon": 256
+        }
+      ],
+      "train_costs": [
+        4401169,
+        4401729,
+        4401351
+      ],
+      "proposal": {
+        "gain": 4,
+        "horizon": 512
+      },
+      "before": 4460934,
+      "candidate": 4460929,
+      "accept": true
+    },
+    {
+      "round": 5,
+      "base": {
+        "gain": 4,
+        "horizon": 512
+      },
+      "options": [
+        {
+          "gain": 4,
+          "horizon": 0
+        },
+        {
+          "gain": 4,
+          "horizon": 256
+        }
+      ],
+      "train_costs": [
+        4401943,
+        4400990
+      ],
+      "proposal": {
+        "gain": 4,
+        "horizon": 256
+      },
+      "before": 4460929,
+      "candidate": 4460921,
+      "accept": true
+    },
+    {
+      "round": 6,
+      "base": {
+        "gain": 4,
+        "horizon": 256
+      },
+      "options": [
+        {
+          "gain": 3,
+          "horizon": 256
+        },
+        {
+          "gain": 4,
+          "horizon": 128
+        }
+      ],
+      "train_costs": [
+        4401351,
+        4401269
+      ],
+      "proposal": {
+        "gain": 4,
+        "horizon": 128
+      },
+      "before": 4460921,
+      "candidate": 4461659,
+      "accept": false
+    },
+    {
+      "round": 7,
+      "base": {
+        "gain": 4,
+        "horizon": 256
+      },
+      "options": [
+        {
+          "gain": 3,
+          "horizon": 256
+        }
+      ],
+      "train_costs": [
+        4401351
+      ],
+      "proposal": {
+        "gain": 3,
+        "horizon": 256
+      },
+      "before": 4460921,
+      "candidate": 4461050,
+      "accept": false
+    }
+  ]
+}

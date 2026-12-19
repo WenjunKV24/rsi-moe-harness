@@ -1,0 +1,31 @@
+seed,mode,rounds,accepts,accepted_rounds,feature_order,same_tree_as_adaptive,validation_total,fresh_total,fresh_mean
+0,fixed,16,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,27028,203414,264.861979
+0,memory,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,27028,203414,264.861979
+0,adaptive,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty margin peak_pct row_size density,1,27028,203414,264.861979
+1,fixed,16,2,1 2,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,21780,195194,254.158854
+1,memory,7,2,1 2,margin uncertainty row_size peak_pct density margin uncertainty,1,21780,195194,254.158854
+1,adaptive,7,2,1 2,margin uncertainty row_size peak_pct density margin uncertainty,1,21780,195194,254.158854
+2,fixed,16,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,28502,204732,266.578125
+2,memory,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,28502,204732,266.578125
+2,adaptive,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty margin peak_pct row_size density,1,28502,204732,266.578125
+3,fixed,16,2,1 2,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,27005,199702,260.028646
+3,memory,7,2,1 2,margin uncertainty row_size peak_pct density margin uncertainty,1,27005,199702,260.028646
+3,adaptive,7,2,1 2,margin uncertainty row_size peak_pct density uncertainty margin,1,27005,199702,260.028646
+4,fixed,16,3,1 3 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,22890,208978,272.106771
+4,memory,11,3,1 3 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,22890,208978,272.106771
+4,adaptive,13,3,1 3 8,margin uncertainty row_size peak_pct density row_size uncertainty margin peak_pct margin uncertainty row_size density,1,22890,208978,272.106771
+5,fixed,16,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,23376,195941,255.131510
+5,memory,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,23376,195941,255.131510
+5,adaptive,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty margin peak_pct row_size density,1,23376,195941,255.131510
+6,fixed,16,4,1 2 3 7,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,24562,196653,256.058594
+6,memory,12,4,1 2 3 7,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty,1,24562,196653,256.058594
+6,adaptive,12,4,1 2 3 7,margin uncertainty row_size peak_pct density margin uncertainty uncertainty peak_pct margin row_size density,1,24562,196653,256.058594
+7,fixed,16,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,25608,218901,285.027344
+7,memory,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,25608,218901,285.027344
+7,adaptive,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty margin peak_pct row_size density,1,25608,218901,285.027344
+8,fixed,16,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,28969,203815,265.384115
+8,memory,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,28969,203815,265.384115
+8,adaptive,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty margin peak_pct row_size density,1,28969,203815,265.384115
+9,fixed,16,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,32824,209225,272.428385
+9,memory,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty row_size peak_pct density margin,1,32824,209225,272.428385
+9,adaptive,11,3,1 2 6,margin uncertainty row_size peak_pct density margin uncertainty margin peak_pct row_size density,1,32824,209225,272.428385

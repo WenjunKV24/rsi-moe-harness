@@ -1,0 +1,3 @@
+v2 microseconds per call, median 20.159 9 rounds: [19.068, 18.759, 20.413, 19.192, 20.159, 20.487, 20.101, 31.226, 22.085]
+tuned microseconds per call, median 13.544 9 rounds: [13.544, 14.096, 13.425, 13.219, 13.915, 13.314, 15.05, 14.199, 13.497]
+frozen microseconds per call, median 13.493 9 rounds: [14.429, 13.41, 12.48, 13.023, 13.375, 13.738, 14.261, 14.812, 13.493]
